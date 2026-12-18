@@ -1,0 +1,10 @@
+# Build and submission scratch directories
+obj/
+attestation/work/
+attestation/out/
+
+# Local logs and user settings
+*.log
+*.user
+*.suo
+.vs/
